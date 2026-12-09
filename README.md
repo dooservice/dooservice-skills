@@ -28,3 +28,6 @@ For Odoo itself — its framework and its apps, version by version — add
 ## License
 
 LGPL-3.0-only, as odoo-skills.
+
+"Dooservice" and its logo are trademarks and are not covered by the license: see
+[TRADEMARK.md](TRADEMARK.md). Contributions require the [Contributor License Agreement](CLA.md).
