@@ -17,10 +17,11 @@ claude mcp add --transport http dooservice https://mcp.dooservice.sh/mcp
 | `connecting.md` | the MCP server, the three levels and the refusals about a connection |
 | `reading.md` | projects, environments, logs, deployments, backups and jobs |
 | `failures.md` | `explain_failure` and how to find the cause of a failure |
+| `health.md` | production's load, alerts, errors and the workers it needs |
 | `working.md` | clones, branches, rebuilds and backups outside production |
 | `code.md` | workspaces, pull request rules and trying a branch on a copy |
 | `odoo-data.md` | reading and changing records through the ORM |
-| `production.md` | proposals an admin approves |
+| `production.md` | proposals an admin approves, resizing workers included |
 
 For Odoo itself — its framework and its apps, version by version — add
 [odoo-skills](https://github.com/dooservice/odoo-skills) too.
